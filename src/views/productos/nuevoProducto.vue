@@ -21,7 +21,9 @@
         </div>
 
         <div class="campo">
-          <label for="descripcion" class="etiqueta">Descripción del producto*:</label>
+          <Center
+            ><label for="descripcion" class="etiqueta">Descripción del producto*:</label></Center
+          >
           <Textarea
             v-model="producto.descripcion"
             id="descripcion"
